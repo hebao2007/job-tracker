@@ -31,7 +31,7 @@ jobs:
           SMTP_PORT: ${{ secrets.SMTP_PORT }}
           SMTP_USER: ${{ secrets.SMTP_USER }}
           SMTP_PASS: ${{ secrets.SMTP_PASS }}
-          MIN_SCORE: "15"
+          MIN_SCORE: "8"
 
       - name: Commit updated job database
         run: |
