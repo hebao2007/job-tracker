@@ -12,7 +12,7 @@ import requests
 
 RAPIDAPI_KEY = os.getenv("RAPIDAPI_KEY")
 RAPIDAPI_HOST = os.getenv("RAPIDAPI_HOST", "jsearch.p.rapidapi.com")
-MIN_SCORE = int(os.getenv("MIN_SCORE", "15"))
+MIN_SCORE = int(os.getenv("MIN_SCORE", "8"))
 
 REPORT_TO = os.getenv("REPORT_TO")
 FROM_EMAIL = os.getenv("FROM_EMAIL")
